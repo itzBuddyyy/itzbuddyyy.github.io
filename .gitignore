@@ -1,0 +1,11 @@
+# raw Higgsfield outputs, job logs and the private reference photo
+assets/gen/
+gen-*.txt
+ref/
+optimizer-reference.html
+# stream kit is local (OBS), not part of the website
+overlays/
+.impeccable/
+out/
+scratch-*
+.playwright-mcp/
