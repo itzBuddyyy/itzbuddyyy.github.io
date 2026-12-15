@@ -7,8 +7,8 @@ W, H = 1920, 1080
 VIOLET, DEEP, INK, WHITE = (124, 77, 255), (42, 17, 69), (7, 3, 12), (255, 255, 255)
 OUT = "overlays/"
 os.makedirs(OUT, exist_ok=True)
-emblem = Image.open("assets/brand/emblem.png")
-wordmark = Image.open("assets/brand/wordmark.png")
+emblem = Image.open("assets/brand/2026/logo-diamond-glow-600.png")   # 2026 kit: B03 diamond (scripts/brand-2026.py)
+wordmark = Image.open("assets/brand/2026/itzbuddy-script-240h.png")  # 2026 kit: A01 script
 
 def fit(img, h):
     return img.resize((round(img.width * h / img.height), h), Image.LANCZOS)

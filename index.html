@@ -7,11 +7,12 @@
 <meta name="description" content="Luca, aka itzBuddy: Italian developer, AI video creator and streamer. Apps, videos and every link in one place.">
 <meta name="theme-color" content="#06030b">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="assets/img/favicon.png">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="assets/brand/2026/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/2026/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/2026/apple-touch-icon-180.png">
 <meta property="og:title" content="itzBuddy.">
 <meta property="og:description" content="Apps, videos and streams by Luca, from Italy.">
-<meta property="og:image" content="https://itzbuddyyy.github.io/assets/img/og.jpg">
+<meta property="og:image" content="https://itzbuddyyy.github.io/assets/brand/2026/og-1200x630.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +68,7 @@
   /* ---------- nav */
   .nav { position: fixed; z-index: 40; top: 16px; left: 50%; transform: translateX(-50%); width: min(var(--max), calc(100% - 2 * var(--m))); height: 60px; display: flex; align-items: center; gap: 28px; padding: 0 10px 0 18px; border-radius: 999px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; letter-spacing: -0.03em; }
-  .brand img { width: 24px; height: 28px; object-fit: contain; }
+  .brand img { width: auto; height: 48px; }
   .nav ul { display: flex; gap: 30px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 14px; font-weight: 500; }
   .nav ul a { color: var(--text-2); transition: color .2s; } .nav ul a:hover, .nav ul a[aria-current] { color: #fff; }
   .lang { height: 40px; padding: 0 16px; border-radius: 999px; border: 0; cursor: pointer; font: 600 13px var(--font); color: #fff; background: rgba(255,255,255,.1); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
@@ -175,17 +176,18 @@
     .links, .facts { grid-template-columns: 1fr; }
     .card .body { padding: 22px 12px 12px; }
     .scroll-cue { display: none; }
+    .brand img { height: 36px; }   /* diamond alone: the script needs 48 px or more */
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#main" data-it="Vai al contenuto">Skip to content</a>
-<div class="intro" aria-hidden="true"><img src="assets/brand/emblem.png" alt=""></div>
+<div class="intro" aria-hidden="true"><img src="assets/brand/2026/logo-diamond-glow-168.png" alt=""></div>
 <div class="field" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <canvas id="sparks" aria-hidden="true"></canvas>
 
 <nav class="nav glass" aria-label="Main">
-  <a class="brand" href="#top" aria-label="itzBuddy, home"><img src="assets/brand/emblem.png" alt=""><span>itzBuddy<span class="dot">.</span></span></a>
+  <a class="brand" href="#top" aria-label="itzBuddy, home"><picture><source media="(min-width: 601px)" srcset="assets/brand/2026/lockup-diamond-script-48@1x.png 1x, assets/brand/2026/lockup-diamond-script-48@2x.png 2x"><img src="assets/brand/2026/logo-diamond-72.png" alt=""></picture></a>
   <ul id="menu">
     <li><a href="#about" data-it="Chi sono">About</a></li>
     <li><a href="#apps">App</a></li>
@@ -198,7 +200,7 @@
 
 <main id="main">
   <header class="hero" id="top">
-    <img class="hero-mark rise" src="assets/brand/emblem.png" alt="">
+    <img class="hero-mark rise" src="assets/brand/2026/logo-diamond-glow-168.png" alt="">
     <h1 class="rise" style="--d:.08s"><span class="grad">itzBuddy</span><span class="dot">.</span></h1>
     <p class="lead rise" style="--d:.18s" data-it-html="Sono <b>Luca</b>, dall'Italia. Creo app, faccio video con l'AI e vado in live su Twitch.">I'm <b>Luca</b>, from Italy. I build apps, make videos with AI and stream on Twitch.</p>
     <div class="hero-cta rise" style="--d:.28s">
@@ -283,7 +285,7 @@
 </main>
 
 <footer>
-  <img class="big-mark rise" src="assets/brand/wordmark.png" alt="itzBuddy. Est. Italia" loading="lazy">
+  <img class="big-mark rise" src="assets/brand/2026/itzbuddy-script.svg" alt="itzBuddy" loading="lazy">
   <div class="foot"><span>© 2026 Luca “itzBuddy”</span><span data-it="Fatto a mano in Italia">Handmade in Italy</span><a href="#top" data-it="Torna su ↑">Back to top ↑</a></div>
 </footer>
 
